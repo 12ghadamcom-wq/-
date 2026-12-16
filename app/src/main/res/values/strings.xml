@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">نامه به خود</string>
+    <string name="nav_write">نامه امروز</string>
+    <string name="nav_chart">نمودار امتیاز</string>
+    <string name="nav_archive">دفتر نامه‌ها</string>
+
+    <string name="write_header_subtitle">هر روز چند خط برای خودت بنویس و به حالت نمره بده</string>
+    <string name="write_go_today">بازگشت به امروز</string>
+    <string name="write_pick_date">تقویم شمسی</string>
+    <string name="write_prev_day">روز قبل</string>
+    <string name="write_next_day">روز بعد</string>
+
+    <string name="letter_title_label">عنوان یا خطاب (اختیاری)</string>
+    <string name="letter_title_placeholder">سلام به خودِ امروزم...</string>
+    <string name="letter_body_label">نامه امروزت</string>
+    <string name="letter_body_placeholder">امروز چطور گذشت؟ چه حسی داشتی و چه چیزی یاد گرفتی؟</string>
+
+    <string name="score_card_title">نمره امروز من (از ۰ تا ۱۰۰)</string>
+    <string name="score_out_of_hundred">از ۱۰۰</string>
+    <string name="score_decrease">کاهش نمره</string>
+    <string name="score_increase">افزایش نمره</string>
+
+    <string name="action_save_letter">ثبت نامه و نمره</string>
+    <string name="action_update_letter">به‌روزرسانی نامه</string>
+    <string name="action_edit_letter">ویرایش نامه</string>
+    <string name="action_delete_letter">حذف نامه</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_confirm_delete">حذف شود</string>
+    <string name="action_view_letter">مشاهده نامه</string>
+    <string name="action_write_first_letter">نوشتن اولین نامه</string>
+
+    <string name="msg_letter_saved">نامه و نمره روز %1$s با موفقیت ثبت شد</string>
+    <string name="msg_letter_updated">نامه روز %1$s به‌روزرسانی شد</string>
+    <string name="msg_letter_deleted">نامه حذف شد</string>
+    <string name="msg_empty_letter_warning">لطفاً متن نامه خود را بنویسید</string>
+
+    <string name="chart_title">روند امتیازهای روزانه</string>
+    <string name="chart_subtitle">تغییرات حال و امتیاز شما در تقویم شمسی</string>
+    <string name="chart_range_7d">۷ روز</string>
+    <string name="chart_range_30d">۳۰ روز</string>
+    <string name="chart_range_month">ماه جاری</string>
+    <string name="chart_range_all">همه</string>
+    <string name="chart_empty_title">هنوز نموداری شکل نگرفته است</string>
+    <string name="chart_empty_subtitle">با ثبت اولین نامه و نمره روزانه، مسیر رشد و حال خودتان را روی نمودار شمسی ببینید.</string>
+    <string name="chart_single_point_hint">با ثبت نامه‌های روزهای دیگر، منحنی تغییرات شما کامل‌تر می‌شود.</string>
+
+    <string name="stat_average">میانگین نمره</string>
+    <string name="stat_best">بهترین نمره</string>
+    <string name="stat_total">تعداد نامه‌ها</string>
+    <string name="stat_streak">تداوم روزانه</string>
+
+    <string name="archive_title">دفتر نامه‌های من</string>
+    <string name="archive_search_hint">جستجو در عنوان یا متن نامه‌ها...</string>
+    <string name="archive_empty_title">دفتر شما هنوز سفید است</string>
+    <string name="archive_empty_subtitle">اولین نامه را به خودتان بنویسید تا اینجا با تاریخ شمسی نگهداری شود.</string>
+    <string name="archive_no_results">نامه‌ای با این عبارت پیدا نشد</string>
+
+    <string name="delete_dialog_title">حذف نامه؟</string>
+    <string name="delete_dialog_body">آیا مطمئن هستید که می‌خواهید نامه روز %1$s را حذف کنید؟</string>
+
+    <string name="calendar_dialog_title">انتخاب تاریخ شمسی</string>
+    <string name="calendar_prev_month">ماه قبل</string>
+    <string name="calendar_next_month">ماه بعد</string>
+    <string name="calendar_legend_saved">روز دارای نامه و نمره</string>
+</resources>

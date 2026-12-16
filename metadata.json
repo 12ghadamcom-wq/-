@@ -1,0 +1,6 @@
+{
+  "name": "نامه به خود",
+  "description": "اپلیکیشن روزانه نوشتن نامه به خود و ثبت نمره از ۰ تا ۱۰۰ با نمودار بر اساس تقویم شمسی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
